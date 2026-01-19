@@ -1,0 +1,1 @@
+let a="Wi-Fi was accidentally invented while trying to make a new type of microwave oven."
